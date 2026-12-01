@@ -112,11 +112,11 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76250,
-          "name": "野兽座驾",
-          "logo": "https://forum.xentaroy.com/1794899926400.jpg",
+          "sid": 76427,
+          "name": "编个丈夫",
+          "logo": "https://forum.xentaroy.com/1796113094924.jpg",
           "biglogo": "",
-          "pf": "5.0",
+          "pf": "7.4",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
@@ -145,9 +145,31 @@
           "hassubtitle": "true"
         },
         {
-          "sid": 76370,
-          "name": "我不好惹3",
-          "logo": "https://forum.xentaroy.com/1795507478470.jpg",
+          "sid": 76450,
+          "name": "你最后留下的歌",
+          "logo": "https://forum.xentaroy.com/1796114376057.jpg",
+          "biglogo": "",
+          "pf": "6.2",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76388,
+          "name": "一切如你所见",
+          "logo": "https://forum.xentaroy.com/1796114405206.jpg",
+          "biglogo": "",
+          "pf": "8.7",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76442,
+          "name": "白色蜗牛",
+          "logo": "https://forum.xentaroy.com/1796114426658.jpg",
           "biglogo": "",
           "pf": "5.0",
           "quality": 1,
@@ -156,31 +178,9 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76326,
-          "name": "温柔的怪物",
-          "logo": "https://forum.xentaroy.com/1795507497880.jpg",
-          "biglogo": "",
-          "pf": "6.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76322,
-          "name": "你是电影",
-          "logo": "https://forum.xentaroy.com/1795507610805.jpg",
-          "biglogo": "",
-          "pf": "5.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76247,
-          "name": "老千4：别西卜之歌",
-          "logo": "https://forum.xentaroy.com/1794900773033.jpg",
+          "sid": 76441,
+          "name": "误杀瞒天记3",
+          "logo": "https://forum.xentaroy.com/1796114462599.jpg",
           "biglogo": "",
           "pf": "5.0",
           "quality": 1,
