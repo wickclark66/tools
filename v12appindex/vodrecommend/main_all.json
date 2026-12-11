@@ -655,20 +655,9 @@
           "title": "電視劇 2026",
           "prolist": [
             {
-              "sid": 76403,
-              "name": "朝九晚六",
-              "logo": "https://forum.xentaroy.com/1795655094715.jpg",
-              "biglogo": "",
-              "pf": "7.2",
-              "quality": 1,
-              "hasvoice": "false",
-              "isdubi": "false",
-              "hassubtitle": "false"
-            },
-            {
-              "sid": 76398,
-              "name": "银翼杀手2099",
-              "logo": "https://forum.xentaroy.com/1795617464528.jpg",
+              "sid": 76618,
+              "name": "骗世同盟",
+              "logo": "https://forum.xentaroy.com/1796868007717.jpg",
               "biglogo": "",
               "pf": "5.0",
               "quality": 2,
@@ -677,31 +666,31 @@
               "hassubtitle": "true"
             },
             {
-              "sid": 76377,
-              "name": "好搭档2",
-              "logo": "https://forum.xentaroy.com/1795503930562.jpg",
+              "sid": 76617,
+              "name": "铁窗风暴",
+              "logo": "https://forum.xentaroy.com/1796868960593.jpg",
               "biglogo": "",
-              "pf": "6.3",
-              "quality": 1,
+              "pf": "5.0",
+              "quality": 2,
               "hasvoice": "false",
               "isdubi": "false",
-              "hassubtitle": "false"
+              "hassubtitle": "true"
             },
             {
-              "sid": 76376,
-              "name": "妈祖在人间",
-              "logo": "https://forum.xentaroy.com/1795503990569.jpg",
+              "sid": 76614,
+              "name": "海岸花店 第2季",
+              "logo": "https://forum.xentaroy.com/1796867861877.jpg",
               "biglogo": "",
-              "pf": "6.9",
-              "quality": 1,
+              "pf": "5.0",
+              "quality": 2,
               "hasvoice": "false",
               "isdubi": "false",
-              "hassubtitle": "false"
+              "hassubtitle": "true"
             },
             {
-              "sid": 76357,
-              "name": "非比寻偿",
-              "logo": "https://forum.xentaroy.com/1795482003489.jpg",
+              "sid": 76610,
+              "name": "云初令",
+              "logo": "https://forum.xentaroy.com/1796866681717.jpg",
               "biglogo": "",
               "pf": "7.0",
               "quality": 1,
@@ -710,11 +699,22 @@
               "hassubtitle": "false"
             },
             {
-              "sid": 76345,
-              "name": "女巫农场",
-              "logo": "https://forum.xentaroy.com/1795417333508.jpg",
+              "sid": 76606,
+              "name": "温特沃斯：中途之家",
+              "logo": "https://forum.xentaroy.com/1796801629446.jpg",
               "biglogo": "",
-              "pf": "7.9",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76597,
+              "name": "伦敦只有谋杀",
+              "logo": "https://forum.xentaroy.com/1796777646877.jpg",
+              "biglogo": "",
+              "pf": "8.3",
               "quality": 1,
               "hasvoice": "false",
               "isdubi": "false",
