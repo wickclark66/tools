@@ -293,15 +293,15 @@
       "msg": "success",
       "prodata": [
         {
-          "sid": 61984,
-          "name": "海底小纵队：海啸大危机",
-          "logo": "https://forum.xentaroy.com/1754635484424.jpg",
+          "sid": 75617,
+          "name": "独角兽学院：秘密揭开 第二章",
+          "logo": "https://forum.xentaroy.com/1797081561014.jpg",
           "biglogo": "",
-          "pf": "6.5",
-          "quality": 1,
+          "pf": "5.0",
+          "quality": 2,
           "hasvoice": "false",
           "isdubi": "false",
-          "hassubtitle": "false"
+          "hassubtitle": "true"
         },
         {
           "sid": 59682,
@@ -315,70 +315,70 @@
           "hassubtitle": "true"
         },
         {
-          "sid": 58054,
-          "name": "海绵宝宝：拯救比奇堡",
-          "logo": "https://forum.xentaroy.com/1754635679450.jpg",
+          "sid": 76341,
+          "name": "哆啦A梦：新·大雄的海底鬼岩城 (粤语)",
+          "logo": "https://forum.xentaroy.com/1797081169971.jpg",
           "biglogo": "",
-          "pf": "6.1",
+          "pf": "6.6",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 52647,
-          "name": "喜羊羊与灰太狼之守护",
-          "logo": "https://forum.xentaroy.com/1754635744520.jpg",
+          "sid": 75940,
+          "name": "小羊肖恩3：怪兽来袭",
+          "logo": "https://forum.xentaroy.com/1797081514826.jpg",
           "biglogo": "",
-          "pf": "5.9",
+          "pf": "5.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 49915,
-          "name": "如果历史是一群喵 第十一季",
-          "logo": "https://forum.xentaroy.com/1754635824000.jpg",
+          "sid": 74622,
+          "name": "玩具总动员5",
+          "logo": "https://forum.xentaroy.com/1797081316157.jpg",
           "biglogo": "",
-          "pf": "0.0",
+          "pf": "8.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 49168,
-          "name": "神偷奶爸4",
-          "logo": "https://forum.xentaroy.com/1754636018817.jpg",
+          "sid": 75134,
+          "name": "汪汪队立大功大电影3：勇闯恐龙岛",
+          "logo": "https://forum.xentaroy.com/1797081355835.jpg",
           "biglogo": "",
-          "pf": "6.3",
+          "pf": "7.2",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 47916,
-          "name": "熊出没·逆转时空",
-          "logo": "https://forum.xentaroy.com/1754635941798.jpg",
+          "sid": 75314,
+          "name": "小精灵弗里克",
+          "logo": "https://forum.xentaroy.com/1797081421467.jpg",
           "biglogo": "",
-          "pf": "6.9",
+          "pf": "5.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 47781,
-          "name": "功夫熊猫4",
-          "logo": "https://forum.xentaroy.com/1754636004195.jpg",
+          "sid": 76533,
+          "name": "布偶奇遇记：棒棒礼物过佳节",
+          "logo": "https://forum.xentaroy.com/1797081473127.jpg",
           "biglogo": "",
-          "pf": "6.5",
-          "quality": 1,
+          "pf": "5.0",
+          "quality": 2,
           "hasvoice": "false",
           "isdubi": "false",
-          "hassubtitle": "false"
+          "hassubtitle": "true"
         }
       ]
     }
@@ -511,7 +511,7 @@
           "name": "你为谁诉讼",
           "logo": "https://forum.xentaroy.com/1795678128457.jpg",
           "biglogo": "",
-          "pf": "5.9",
+          "pf": "5.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",

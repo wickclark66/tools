@@ -1,0 +1,728 @@
+[
+  {
+    "main_13": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 76582,
+          "name": "第二个信号",
+          "logo": "https://forum.xentaroy.com/1796975288636.jpg",
+          "biglogo": "",
+          "pf": "7.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76570,
+          "name": "暮光公馆",
+          "logo": "https://forum.xentaroy.com/1796975317457.jpg",
+          "biglogo": "",
+          "pf": "7.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76552,
+          "name": "微醺大饭店1980s",
+          "logo": "https://forum.xentaroy.com/1796975368956.jpg",
+          "biglogo": "",
+          "pf": "6.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76548,
+          "name": "神之珠",
+          "logo": "https://forum.xentaroy.com/1796975394732.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76522,
+          "name": "好老板",
+          "logo": "https://forum.xentaroy.com/1796975448696.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 76521,
+          "name": "我们的蓝调时光",
+          "logo": "https://forum.xentaroy.com/1796975467247.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 76506,
+          "name": "坏猴子 第二季",
+          "logo": "https://forum.xentaroy.com/1796975554084.jpg",
+          "biglogo": "",
+          "pf": "8.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76479,
+          "name": "第五名发家",
+          "logo": "https://forum.xentaroy.com/1796975601215.jpg",
+          "biglogo": "",
+          "pf": "7.3",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        }
+      ]
+    }
+  },
+  {
+    "main_14": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 76333,
+          "name": "斗破苍穹剧场版 双帝之战​",
+          "logo": "https://forum.xentaroy.com/1795504694664.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76428,
+          "name": "编个丈夫",
+          "logo": "https://forum.xentaroy.com/1796113094924.jpg",
+          "biglogo": "",
+          "pf": "7.4",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76139,
+          "name": "八仙！",
+          "logo": "https://forum.xentaroy.com/1794297013271.jpg",
+          "biglogo": "",
+          "pf": "8.2",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76042,
+          "name": "天启Z：新世界",
+          "logo": "https://forum.xentaroy.com/1793694397707.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "true",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 76451,
+          "name": "你最后留下的歌",
+          "logo": "https://forum.xentaroy.com/1796114376057.jpg",
+          "biglogo": "",
+          "pf": "6.2",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76389,
+          "name": "一切如你所见",
+          "logo": "https://forum.xentaroy.com/1796114405206.jpg",
+          "biglogo": "",
+          "pf": "8.7",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76443,
+          "name": "白色蜗牛",
+          "logo": "https://forum.xentaroy.com/1796114426658.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76442,
+          "name": "误杀瞒天记3",
+          "logo": "https://forum.xentaroy.com/1796114462599.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        }
+      ]
+    }
+  },
+  {
+    "main_15": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 76405,
+          "name": "万千星辉贺台庆2026",
+          "logo": "https://forum.xentaroy.com/1795742295349.jpg",
+          "biglogo": "",
+          "pf": "5.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76395,
+          "name": "寻色中国2",
+          "logo": "https://forum.xentaroy.com/1795742345563.jpg",
+          "biglogo": "",
+          "pf": "5.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76369,
+          "name": "卡伦·里德的审判：雪地警员死亡谜案",
+          "logo": "https://forum.xentaroy.com/1795742367874.jpg",
+          "biglogo": "",
+          "pf": "7.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76335,
+          "name": "继续营业中",
+          "logo": "https://forum.xentaroy.com/1795742407805.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76334,
+          "name": "奔跑吧·大湾区篇",
+          "logo": "https://forum.xentaroy.com/1795742425556.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76331,
+          "name": "乡村度假2",
+          "logo": "https://forum.xentaroy.com/1795742439191.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76317,
+          "name": "中国唱将2026",
+          "logo": "https://forum.xentaroy.com/1795742578382.jpg",
+          "biglogo": "",
+          "pf": "0.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76316,
+          "name": "守护解放西7",
+          "logo": "https://forum.xentaroy.com/1795742602364.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        }
+      ]
+    }
+  },
+  {
+    "main_16": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 75618,
+          "name": "独角兽学院：秘密揭开 第二章",
+          "logo": "https://forum.xentaroy.com/1797081561014.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 59682,
+          "name": "寻家 第二季",
+          "logo": "https://forum.xentaroy.com/1754635558652.jpg",
+          "biglogo": "",
+          "pf": "7.4",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 76342,
+          "name": "哆啦A梦：新·大雄的海底鬼岩城 (粤语)",
+          "logo": "https://forum.xentaroy.com/1797081169971.jpg",
+          "biglogo": "",
+          "pf": "6.6",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 75941,
+          "name": "小羊肖恩3：怪兽来袭",
+          "logo": "https://forum.xentaroy.com/1797081514826.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 74622,
+          "name": "玩具总动员5",
+          "logo": "https://forum.xentaroy.com/1797081316157.jpg",
+          "biglogo": "",
+          "pf": "8.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 75134,
+          "name": "汪汪队立大功大电影3：勇闯恐龙岛",
+          "logo": "https://forum.xentaroy.com/1797081355835.jpg",
+          "biglogo": "",
+          "pf": "7.2",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 75314,
+          "name": "小精灵弗里克",
+          "logo": "https://forum.xentaroy.com/1797081421467.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76534,
+          "name": "布偶奇遇记：棒棒礼物过佳节",
+          "logo": "https://forum.xentaroy.com/1797081473127.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        }
+      ]
+    }
+  },
+  {
+    "main_25": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 72946,
+          "name": "二十世纪电气目录",
+          "logo": "https://forum.xentaroy.com/1783578149658.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72991,
+          "name": "最强出涸皇子的暗跃帝位争夺",
+          "logo": "https://forum.xentaroy.com/1783579532739.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 73085,
+          "name": "不虐待我的继母与继姐",
+          "logo": "https://forum.xentaroy.com/1783579576481.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72989,
+          "name": "被遗弃圣女的异世界美食之旅 用隐藏技能召唤了露营车",
+          "logo": "https://forum.xentaroy.com/1783579664459.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72907,
+          "name": "无职转生Ⅲ 到了异世界就拿出真本事",
+          "logo": "https://forum.xentaroy.com/1783579123947.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72043,
+          "name": "我独自盗墓",
+          "logo": "https://forum.xentaroy.com/1783579230165.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72550,
+          "name": "猫与龙",
+          "logo": "https://forum.xentaroy.com/1783579420782.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 72332,
+          "name": "斩神之凡尘神域Ⅱ",
+          "logo": "https://forum.xentaroy.com/1783579359188.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        }
+      ]
+    }
+  },
+  {
+    "main_39": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "sid": 76344,
+          "name": "庶女",
+          "logo": "https://forum.xentaroy.com/1795678098457.jpg",
+          "biglogo": "",
+          "pf": "5.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76397,
+          "name": "天地男儿",
+          "logo": "https://forum.xentaroy.com/1795678113670.jpg",
+          "biglogo": "",
+          "pf": "6.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76376,
+          "name": "你为谁诉讼",
+          "logo": "https://forum.xentaroy.com/1795678128457.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76343,
+          "name": "百草追凶",
+          "logo": "https://forum.xentaroy.com/1795678162066.jpg",
+          "biglogo": "",
+          "pf": "6.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76302,
+          "name": "繁华落尽 第二季",
+          "logo": "https://forum.xentaroy.com/1795678196353.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76292,
+          "name": "罪恶拼图",
+          "logo": "https://forum.xentaroy.com/1795678214427.jpg",
+          "biglogo": "",
+          "pf": "5.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76282,
+          "name": "凤起微月",
+          "logo": "https://forum.xentaroy.com/1795678540023.jpg",
+          "biglogo": "",
+          "pf": "5.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76281,
+          "name": "霓虹尽欢",
+          "logo": "https://forum.xentaroy.com/1795678670908.jpg",
+          "biglogo": "",
+          "pf": "6.8",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        }
+      ]
+    }
+  },
+  {
+    "main_8888": {
+      "code": 0,
+      "msg": "success",
+      "prodata": [
+        {
+          "title": "電影 2026",
+          "prolist": [
+            {
+              "sid": 76333,
+              "name": "斗破苍穹剧场版 双帝之战​",
+              "logo": "https://forum.xentaroy.com/1795351325271.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76251,
+              "name": "野兽座驾",
+              "logo": "https://forum.xentaroy.com/1794737188872.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76371,
+              "name": "我不好惹3",
+              "logo": "https://forum.xentaroy.com/1795485562393.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76327,
+              "name": "温柔的怪物",
+              "logo": "https://forum.xentaroy.com/1795139925775.jpg",
+              "biglogo": "",
+              "pf": "6.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76323,
+              "name": "你是电影",
+              "logo": "https://forum.xentaroy.com/1795225589114.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76248,
+              "name": "老千4：别西卜之歌",
+              "logo": "https://forum.xentaroy.com/1794621732179.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            }
+          ]
+        },
+        {
+          "title": "電視劇 2026",
+          "prolist": [
+            {
+              "sid": 76619,
+              "name": "骗世同盟",
+              "logo": "https://forum.xentaroy.com/1796868007717.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 2,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "true"
+            },
+            {
+              "sid": 76618,
+              "name": "铁窗风暴",
+              "logo": "https://forum.xentaroy.com/1796868960593.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 2,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "true"
+            },
+            {
+              "sid": 76615,
+              "name": "海岸花店 第2季",
+              "logo": "https://forum.xentaroy.com/1796867861877.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 2,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "true"
+            },
+            {
+              "sid": 76611,
+              "name": "云初令",
+              "logo": "https://forum.xentaroy.com/1796866681717.jpg",
+              "biglogo": "",
+              "pf": "7.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76607,
+              "name": "温特沃斯：中途之家",
+              "logo": "https://forum.xentaroy.com/1796801629446.jpg",
+              "biglogo": "",
+              "pf": "5.0",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            },
+            {
+              "sid": 76598,
+              "name": "伦敦只有谋杀",
+              "logo": "https://forum.xentaroy.com/1796777646877.jpg",
+              "biglogo": "",
+              "pf": "8.3",
+              "quality": 1,
+              "hasvoice": "false",
+              "isdubi": "false",
+              "hassubtitle": "false"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
