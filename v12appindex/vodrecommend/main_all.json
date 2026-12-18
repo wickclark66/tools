@@ -485,9 +485,20 @@
       "msg": "success",
       "prodata": [
         {
-          "sid": 76343,
-          "name": "庶女",
-          "logo": "https://forum.xentaroy.com/1795678098457.jpg",
+          "sid": 76679,
+          "name": "厨娘·雪见问情",
+          "logo": "https://forum.xentaroy.com/1797579370722.jpg",
+          "biglogo": "",
+          "pf": "0.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76674,
+          "name": "北派笔记 第二季",
+          "logo": "https://forum.xentaroy.com/1797579550511.jpg",
           "biglogo": "",
           "pf": "5.9",
           "quality": 1,
@@ -496,31 +507,20 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76396,
-          "name": "天地男儿",
-          "logo": "https://forum.xentaroy.com/1795678113670.jpg",
+          "sid": 76657,
+          "name": "我的大小姐",
+          "logo": "https://forum.xentaroy.com/1797580097807.jpg",
           "biglogo": "",
-          "pf": "6.0",
+          "pf": "7.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
         },
         {
-          "sid": 76375,
-          "name": "你为谁诉讼",
-          "logo": "https://forum.xentaroy.com/1795678128457.jpg",
-          "biglogo": "",
-          "pf": "5.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76342,
-          "name": "百草追凶",
-          "logo": "https://forum.xentaroy.com/1795678162066.jpg",
+          "sid": 76703,
+          "name": "报告山长，有怪物！",
+          "logo": "https://forum.xentaroy.com/1797580170085.jpg",
           "biglogo": "",
           "pf": "6.9",
           "quality": 1,
@@ -529,9 +529,9 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76301,
-          "name": "繁华落尽 第二季",
-          "logo": "https://forum.xentaroy.com/1795678196353.jpg",
+          "sid": 76645,
+          "name": "风景这边独好",
+          "logo": "https://forum.xentaroy.com/1797580285017.jpg",
           "biglogo": "",
           "pf": "5.0",
           "quality": 1,
@@ -540,9 +540,20 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76291,
-          "name": "罪恶拼图",
-          "logo": "https://forum.xentaroy.com/1795678214427.jpg",
+          "sid": 76608,
+          "name": "月隐传说",
+          "logo": "https://forum.xentaroy.com/1797580394557.jpg",
+          "biglogo": "",
+          "pf": "6.9",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76585,
+          "name": "夜玲珑",
+          "logo": "https://forum.xentaroy.com/1797580453126.jpg",
           "biglogo": "",
           "pf": "5.9",
           "quality": 1,
@@ -551,22 +562,11 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76281,
-          "name": "凤起微月",
-          "logo": "https://forum.xentaroy.com/1795678540023.jpg",
+          "sid": 76658,
+          "name": "大事件",
+          "logo": "https://forum.xentaroy.com/1797580528084.jpg",
           "biglogo": "",
-          "pf": "5.9",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76280,
-          "name": "霓虹尽欢",
-          "logo": "https://forum.xentaroy.com/1795678670908.jpg",
-          "biglogo": "",
-          "pf": "6.8",
+          "pf": "5.0",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
