@@ -197,42 +197,20 @@
       "msg": "success",
       "prodata": [
         {
-          "sid": 76405,
-          "name": "万千星辉贺台庆2026",
-          "logo": "https://forum.xentaroy.com/1795742295349.jpg",
+          "sid": 76778,
+          "name": "尼克·卡农当爸趣",
+          "logo": "https://forum.xentaroy.com/1798013566978.jpg",
           "biglogo": "",
-          "pf": "5.9",
-          "quality": 1,
+          "pf": "5.0",
+          "quality": 2,
           "hasvoice": "false",
           "isdubi": "false",
-          "hassubtitle": "false"
+          "hassubtitle": "true"
         },
         {
-          "sid": 76395,
-          "name": "寻色中国2",
-          "logo": "https://forum.xentaroy.com/1795742345563.jpg",
-          "biglogo": "",
-          "pf": "5.9",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76369,
-          "name": "卡伦·里德的审判：雪地警员死亡谜案",
-          "logo": "https://forum.xentaroy.com/1795742367874.jpg",
-          "biglogo": "",
-          "pf": "7.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76335,
-          "name": "继续营业中",
-          "logo": "https://forum.xentaroy.com/1795742407805.jpg",
+          "sid": 76786,
+          "name": "女子推理社 第三季",
+          "logo": "https://forum.xentaroy.com/1798013579626.jpg",
           "biglogo": "",
           "pf": "5.0",
           "quality": 1,
@@ -241,31 +219,9 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76334,
-          "name": "奔跑吧·大湾区篇",
-          "logo": "https://forum.xentaroy.com/1795742425556.jpg",
-          "biglogo": "",
-          "pf": "5.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76331,
-          "name": "乡村度假2",
-          "logo": "https://forum.xentaroy.com/1795742439191.jpg",
-          "biglogo": "",
-          "pf": "5.0",
-          "quality": 1,
-          "hasvoice": "false",
-          "isdubi": "false",
-          "hassubtitle": "false"
-        },
-        {
-          "sid": 76317,
-          "name": "中国唱将2026",
-          "logo": "https://forum.xentaroy.com/1795742578382.jpg",
+          "sid": 76781,
+          "name": "地球之极·侣行第十一季",
+          "logo": "https://forum.xentaroy.com/1798013646559.jpg",
           "biglogo": "",
           "pf": "0.0",
           "quality": 1,
@@ -274,15 +230,59 @@
           "hassubtitle": "false"
         },
         {
-          "sid": 76316,
-          "name": "守护解放西7",
-          "logo": "https://forum.xentaroy.com/1795742602364.jpg",
+          "sid": 76764,
+          "name": "犯罪者們",
+          "logo": "https://forum.xentaroy.com/1798013779259.jpg",
           "biglogo": "",
-          "pf": "5.0",
+          "pf": "6.3",
           "quality": 1,
           "hasvoice": "false",
           "isdubi": "false",
           "hassubtitle": "false"
+        },
+        {
+          "sid": 76747,
+          "name": "世外劫余",
+          "logo": "https://forum.xentaroy.com/1798013835791.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
+        },
+        {
+          "sid": 76731,
+          "name": "中国医生4：罕见人生",
+          "logo": "https://forum.xentaroy.com/1798013948538.jpg",
+          "biglogo": "",
+          "pf": "6.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76730,
+          "name": "游戏卡还能这样?",
+          "logo": "https://forum.xentaroy.com/1798014024927.jpg",
+          "biglogo": "",
+          "pf": "7.0",
+          "quality": 1,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "false"
+        },
+        {
+          "sid": 76716,
+          "name": "致命婚外情：未成年情人杀夫案",
+          "logo": "https://forum.xentaroy.com/1798014069938.jpg",
+          "biglogo": "",
+          "pf": "5.0",
+          "quality": 2,
+          "hasvoice": "false",
+          "isdubi": "false",
+          "hassubtitle": "true"
         }
       ]
     }
